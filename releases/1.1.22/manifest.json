@@ -1,0 +1,169 @@
+{
+  "version": "1.1.22",
+  "files": [
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/calc/geometry.py",
+      "sha256": "fb611c9520848d89bc98a59efb3ce256bb95f2893b9a8a72f7a2cc2dfc2c5cca",
+      "size": 12216,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/calc/geometry.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/calc/order_summary.py",
+      "sha256": "b0055b1f8e402b0b214ca396bbaa06f2c46a4a6ae85765bfbb8102e5463c47a7",
+      "size": 22607,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/calc/order_summary.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/elements/calc_tile_style.py",
+      "sha256": "194f93f14c8aec1f306049820d45ec7f2f6ad65913bea7cc7af70a8483b02979",
+      "size": 7929,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/elements/calc_tile_style.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/elements/client_strip.py",
+      "sha256": "4d31ecf328a9d4d19d49dc798cabda6e82b71028a045fba455a68a3a21a26496",
+      "size": 16653,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/elements/client_strip.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/elements/zamer_tile.py",
+      "sha256": "7780ffb6b36af4f2ad8e0818f10e3652cbbf666fc7cd597e0b5adc6aef2daa9e",
+      "size": 73496,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/elements/zamer_tile.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/sql/migrations/019_blocks_zamer_per_service.sql",
+      "sha256": "25615ebd1f5fa0710027ff7e528c2b80ef08ed116f85f7f1ade342081b0ca7e8",
+      "size": 4563,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/sql/migrations/019_blocks_zamer_per_service.sql"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/sql/migrations/019_mirror_quick_estimates_notify.sql",
+      "sha256": "6bfc922cc9605d6063eb9b2162e21132cfb36caf65ca5f1256eeddcea82c5b93",
+      "size": 2213,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/sql/migrations/019_mirror_quick_estimates_notify.sql"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/sql/migrations/apply_019_mirror_quick_estimates_notify.py",
+      "sha256": "bb9c3c032edb58f17a52d78618d7e566346ea9df1c3b1eb087c0bb878332f265",
+      "size": 1861,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/sql/migrations/apply_019_mirror_quick_estimates_notify.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/BLOCKS/xx.py",
+      "sha256": "549c76b9a3f375f4fd685fab2bce285138a119a92beb058195050c438bcde78a",
+      "size": 105248,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/BLOCKS/xx.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/db_main.py",
+      "sha256": "ea7e055cde0eac260407837033bf7d5372cf325b91607c18d27fb878b7273206",
+      "size": 91018,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/db_main.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/logic/g_export.py",
+      "sha256": "43860280d5db09d454f2ec33d08116e15007cd886e48f947f5df35481fb79325",
+      "size": 17187,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/logic/g_export.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/logic/production_instructions.py",
+      "sha256": "42f51274d47197f44196b7aa6472e34355cc9c53576b7e85e9389ffe9bef14d5",
+      "size": 125866,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/logic/production_instructions.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/client_statistics_dialog.py",
+      "sha256": "e43dc0d5b5c6ce2b5de67d0bb125f2e501d6c1d8834f03aad77a0801b320dde9",
+      "size": 27433,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/client_statistics_dialog.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/delivery_estimate_dialog.py",
+      "sha256": "54c55b3a25a044d5a7bb76c24e1a4996e3e0d35a2084c38c2736dd1ba724de3c",
+      "size": 6415,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/delivery_estimate_dialog.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/facade_order_dialog.py",
+      "sha256": "cdee765778de2e390df0e8ac1b1cecb76f4111c2f8ec63ac2121317440b3e30a",
+      "size": 229038,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/facade_order_dialog.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/glass_mirror_calc_dialog.py",
+      "sha256": "1ef122a86dd63c6f0e98177eba27f466bdc05359cd603d9a190a2dcd2df2eb06",
+      "size": 32621,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/glass_mirror_calc_dialog.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/glass_order_overview_dialog.py",
+      "sha256": "85a4dcc6821d5fe01298fa2efa7634bcb67e801bf177fdf3697601244e977768",
+      "size": 143526,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/glass_order_overview_dialog.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/main_window.py",
+      "sha256": "eb2d74cad3beb6a2ebaffa1cc6f5f27207478c2888fe6398f2433fdd074a0f8e",
+      "size": 294591,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/main_window.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/orders_list_pg_listen.py",
+      "sha256": "0bf53935eb655da53f05c9cfaa3654de319135d19bf9bcd837603455973ee23e",
+      "size": 3338,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/orders_list_pg_listen.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/plotly_stats_html.py",
+      "sha256": "c86607c109c00066afd7d66d464a673f7eae3179b9c3695a743d59969eeac182",
+      "size": 6918,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/plotly_stats_html.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/sales_order_dialog.py",
+      "sha256": "8bee66d99ffddf84ac0dafe8d9a8b3a9bd3f355cc30a66d65bbfb9513ceb2d5c",
+      "size": 50731,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/sales_order_dialog.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/supplier_card_dialog.py",
+      "sha256": "374da676fe09d0477316af8256471f32ad72da09184013a478f2941640531222",
+      "size": 8319,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/supplier_card_dialog.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/supplier_statistics_dialog.py",
+      "sha256": "ad252e92087ce1a1b59845a8d05eb46958d657e889392edb8596545db26ed918",
+      "size": 28246,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/supplier_statistics_dialog.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/zamer_portal_fulfillment.py",
+      "sha256": "4c1e79a2fb8db303e01f02804f2b099f47905db7ddb33bb1082d485c06f0a0f9",
+      "size": 46148,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/ui/zamer_portal_fulfillment.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/update_client.py",
+      "sha256": "17a068d1a0f31861fbcac4ea3250f9a7a33799d0332dc1308d0abc4c6692f10e",
+      "size": 50885,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/MAIN_PROJECT/update_client.py"
+    },
+    {
+      "rel_path": "db/zamer_portal_sync.py",
+      "sha256": "75f5353e76bc6fb5e1b7237cccf392cd818015fe569023c9790bdc5b2f6e2250",
+      "size": 23057,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/db/zamer_portal_sync.py"
+    },
+    {
+      "rel_path": "logic/g_export.py",
+      "sha256": "43860280d5db09d454f2ec33d08116e15007cd886e48f947f5df35481fb79325",
+      "size": 17187,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.22/files/logic/g_export.py"
+    }
+  ],
+  "delete": [],
+  "min_client": "1.1.12"
+}
