@@ -1,0 +1,18 @@
+[Unit]
+Description=MirrorCut — sync MDM retail prices to PostgreSQL
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Путь INSTALL_ROOT — корень FINAL_SERVICE / FINAL_WINDOW на сервере (родитель MAIN_PROJECT)
+WorkingDirectory=/root/FINAL_SERVICE
+Environment=PYTHONUNBUFFERED=1
+# Переменные MC_PG_* подхватываются из .env через wrapper или EnvironmentFile
+EnvironmentFile=-/root/FINAL_SERVICE/.env
+ExecStart=/root/FINAL_SERVICE/.venv/bin/python MAIN_PROJECT/scripts/update_mdm_prices_daily.py
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

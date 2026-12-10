@@ -1,0 +1,24 @@
+DB 712 | PRISMA\FUTURIS | 175 | HP90INS-NDS-AL-BL | черный никель | HELIOS петля без амортизатора, без пружины вкладная (90/105)
+DB 709 | PRISMA\FUTURIS | 160 | HP90INS-NDS-AL | никель | HELIOS петля без амортизатора, без пружины вкладная (90/105)
+DB 706 | PRISMA\FUTURIS | 175 | HP90FO-NDS-AL-BL | черный никель | HELIOS петля без амортизатора, без пружины накладная (90/105)
+DB 703 | PRISMA\FUTURIS | 160 | HP90FO-NDS-AL | никель | HELIOS петля без амортизатора, без пружины накладная (90/105)
+DB 715 | PRISMA\FUTURIS | 160 | HP90HO-NDS-AL | никель | HELIOS петля без амортизатора, без пружины полунакладная (90/105)
+DB 718 | PRISMA\FUTURIS | 175 | HP90HO-NDS-AL-BL | черный никель | HELIOS петля без амортизатора, без пружины полунакладная (90/105)
+DB 708 | PRISMA\FUTURIS | 160 | HP90INS-ND-AL | никель | HELIOS петля без амортизатора вкладная (90/105)
+DB 711 | PRISMA\FUTURIS | 175 | HP90INS-ND-AL-BL | черный никель | HELIOS петля без амортизатора вкладная (90/105)
+DB 702 | PRISMA\FUTURIS | 160 | HP90FO-ND-AL | никель | HELIOS петля без амортизатора накладная (90/105)
+DB 705 | PRISMA\FUTURIS | 175 | HP90FO-ND-AL-BL | черный никель | HELIOS петля без амортизатора накладная (90/105)
+DB 714 | PRISMA\FUTURIS | 160 | HP90HO-ND-AL | никель | HELIOS петля без амортизатора полунакладная (90/105)
+DB 717 | PRISMA\FUTURIS | 175 | HP90HO-ND-AL-BL | черный никель | HELIOS петля без амортизатора полунакладная (90/105)
+MATCH id=712 price=175 -> HP90INS-NDS-AL-BL 174.74 score=0.79 | HELIOS петля без амортизатора, без пружины вкладная (90/105)
+MATCH id=709 price=160 -> HP90INS-NDS-AL 159.81 score=0.78 | HELIOS петля без амортизатора, без пружины вкладная (90/105)
+MATCH id=706 price=175 -> HP90FO-NDS-AL-BL 174.74 score=0.79 | HELIOS петля без амортизатора, без пружины накладная (90/105
+MATCH id=703 price=160 -> HP90FO-NDS-AL 159.81 score=0.78 | HELIOS петля без амортизатора, без пружины накладная (90/105
+MATCH id=715 price=160 -> HP90HO-NDS-AL 159.81 score=0.78 | HELIOS петля без амортизатора, без пружины полунакладная (90
+MATCH id=718 price=175 -> HP90HO-NDS-AL-BL 174.74 score=0.79 | HELIOS петля без амортизатора, без пружины полунакладная (90
+MATCH id=708 price=160 -> HP90INS-ND-AL 159.81 score=0.75 | HELIOS петля без амортизатора вкладная (90/105)
+MATCH id=711 price=175 -> HP90INS-ND-AL-BL 174.74 score=0.80 | HELIOS петля без амортизатора вкладная (90/105)
+MATCH id=702 price=160 -> HP90FO-ND-AL 159.81 score=0.75 | HELIOS петля без амортизатора накладная (90/105)
+MATCH id=705 price=175 -> HP90FO-ND-AL-BL 174.74 score=0.80 | HELIOS петля без амортизатора накладная (90/105)
+MATCH id=714 price=160 -> HP90HO-ND-AL 159.81 score=0.75 | HELIOS петля без амортизатора полунакладная (90/105)
+MATCH id=717 price=175 -> HP90HO-ND-AL-BL 174.74 score=0.80 | HELIOS петля без амортизатора полунакладная (90/105)

@@ -1,0 +1,7 @@
+id=714
+series=PRISMA\FUTURIS
+name=HELIOS петля без амортизатора полунакладная (90/105)
+color=никель
+price=160
+mdm=HP90HO-ND-AL
+link=https://www.mdm-complect.ru/catalog/petli/180359/

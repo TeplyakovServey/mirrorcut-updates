@@ -1,0 +1,6 @@
+id=711
+series=PRISMA\FUTURIS
+name=HELIOS петля без амортизатора вкладная (90/105)
+price=175
+mdm=HP90INS-ND-AL-BL
+link=https://www.mdm-complect.ru/catalog/petli/180362/

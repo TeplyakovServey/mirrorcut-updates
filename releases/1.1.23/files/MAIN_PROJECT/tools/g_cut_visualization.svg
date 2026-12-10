@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="431" height="628" viewBox="0 0 431 628">
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1976d2"/>
+    </marker>
+    <marker id="arrH" viewBox="0 0 10 10" refX="8" refY="5"
+            markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d32f2f"/>
+    </marker>
+    <marker id="arrV" viewBox="0 0 10 10" refX="8" refY="5"
+            markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#388e3c"/>
+    </marker>
+  </defs>
+
+<rect x="0" y="0" width="431.38" height="628.0999999999999" fill="#1e1e1e"/>
+<text x="48" y="22" fill="#e0e0e0" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">Z409×605 — направления резов — 409×605 мм, резов: 19</text>
+<rect x="48.0" y="76.0" width="335.38" height="496.09999999999997" fill="#3a3a3a" stroke="#666" stroke-width="1"/>
+<rect x="48.0" y="76.0" width="98.39999999999999" height="98.39999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="97.19999999999999" y="125.19999999999999" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K22</text>
+<text x="97.19999999999999" y="140.2" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">120×120</text>
+<rect x="146.39999999999998" y="76.0" width="98.39999999999999" height="98.39999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="195.6" y="125.19999999999999" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K23</text>
+<text x="195.6" y="140.2" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">120×120</text>
+<rect x="244.79999999999998" y="76.0" width="98.39999999999999" height="98.39999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="294.0" y="125.19999999999999" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K24</text>
+<text x="294.0" y="140.2" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">120×120</text>
+<rect x="48.0" y="174.39999999999998" width="98.39999999999999" height="98.39999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="97.19999999999999" y="223.6" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K19</text>
+<text x="97.19999999999999" y="238.6" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">120×120</text>
+<rect x="146.39999999999998" y="174.39999999999998" width="98.39999999999999" height="98.39999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="195.6" y="223.6" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K20</text>
+<text x="195.6" y="238.6" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">120×120</text>
+<rect x="244.79999999999998" y="174.39999999999998" width="98.39999999999999" height="98.39999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="294.0" y="223.6" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K21</text>
+<text x="294.0" y="238.6" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">120×120</text>
+<rect x="48.0" y="272.79999999999995" width="100.03999999999999" height="100.03999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="98.02" y="322.82" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K28</text>
+<text x="98.02" y="337.82" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">122×122</text>
+<rect x="148.04" y="272.79999999999995" width="100.03999999999999" height="100.03999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="198.06" y="322.82" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K29</text>
+<text x="198.06" y="337.82" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">122×122</text>
+<rect x="248.07999999999998" y="272.79999999999995" width="100.03999999999999" height="100.03999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="298.1" y="322.82" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K30</text>
+<text x="298.1" y="337.82" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">122×122</text>
+<rect x="48.0" y="372.84" width="100.03999999999999" height="100.03999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="98.02" y="422.85999999999996" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K25</text>
+<text x="98.02" y="437.85999999999996" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">122×122</text>
+<rect x="148.04" y="372.84" width="100.03999999999999" height="100.03999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="198.06" y="422.85999999999996" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K26</text>
+<text x="198.06" y="437.85999999999996" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">122×122</text>
+<rect x="248.07999999999998" y="372.84" width="100.03999999999999" height="100.03999999999999" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="298.1" y="422.85999999999996" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">K27</text>
+<text x="298.1" y="437.85999999999996" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">122×122</text>
+<rect x="48.0" y="472.88" width="335.38" height="99.22" fill="#5c4a32" stroke="#8d6e63" stroke-width="1"/>
+<text x="215.69" y="522.49" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="13.0" font-weight="bold">OTXOD</text>
+<text x="215.69" y="537.49" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="11.0">409×121</text>
+<rect x="348.12" y="272.79999999999995" width="35.26" height="100.03999999999999" fill="#5c4a32" stroke="#8d6e63" stroke-width="1"/>
+<text x="365.75" y="322.82" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="8.0" font-weight="bold">OTXOD</text>
+<text x="365.75" y="332.82" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="7.0">43×122</text>
+<rect x="348.12" y="372.84" width="35.26" height="100.03999999999999" fill="#5c4a32" stroke="#8d6e63" stroke-width="1"/>
+<text x="365.75" y="422.85999999999996" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="8.0" font-weight="bold">OTXOD</text>
+<text x="365.75" y="432.85999999999996" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="7.0">43×122</text>
+<rect x="343.2" y="76.0" width="40.18" height="98.39999999999999" fill="#5c4a32" stroke="#8d6e63" stroke-width="1"/>
+<text x="363.28999999999996" y="125.19999999999999" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="8.0" font-weight="bold">OTXOD</text>
+<text x="363.28999999999996" y="135.2" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="7.0">49×120</text>
+<rect x="343.2" y="174.39999999999998" width="40.18" height="98.39999999999999" fill="#5c4a32" stroke="#8d6e63" stroke-width="1"/>
+<text x="363.28999999999996" y="223.6" text-anchor="middle" dominant-baseline="middle" fill="#212121" font-family="Arial,sans-serif" font-size="8.0" font-weight="bold">OTXOD</text>
+<text x="363.28999999999996" y="233.6" text-anchor="middle" fill="#546e7a" font-family="Arial,sans-serif" font-size="7.0">49×120</text>
+<line x1="48.41" y1="174.39999999999998" x2="145.99" y2="174.39999999999998" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="97.2" y="170.39999999999998" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">1</text>
+<line x1="146.81" y1="174.39999999999998" x2="244.39" y2="174.39999999999998" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="195.6" y="170.39999999999998" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">2</text>
+<line x1="245.20999999999998" y1="174.39999999999998" x2="382.96999999999997" y2="174.39999999999998" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="314.09" y="170.39999999999998" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">3</text>
+<line x1="48.41" y1="272.79999999999995" x2="145.99" y2="272.79999999999995" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="97.2" y="268.79999999999995" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">4</text>
+<line x1="146.81" y1="272.79999999999995" x2="147.63" y2="272.79999999999995" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="147.22" y="268.79999999999995" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">5</text>
+<line x1="148.45" y1="272.79999999999995" x2="244.39" y2="272.79999999999995" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="196.42" y="268.79999999999995" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">6</text>
+<line x1="245.20999999999998" y1="272.79999999999995" x2="247.67" y2="272.79999999999995" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="246.44" y="268.79999999999995" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">7</text>
+<line x1="248.48999999999998" y1="272.79999999999995" x2="382.96999999999997" y2="272.79999999999995" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="315.72999999999996" y="268.79999999999995" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">8</text>
+<line x1="48.41" y1="372.84" x2="147.63" y2="372.84" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="98.02" y="368.84" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">9</text>
+<line x1="148.45" y1="372.84" x2="247.67" y2="372.84" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="198.06" y="368.84" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">10</text>
+<line x1="248.48999999999998" y1="372.84" x2="382.96999999999997" y2="372.84" stroke="#64b5f6" stroke-width="2.2" marker-end="url(#arrH)" opacity="0.95"/>
+<text x="315.72999999999996" y="368.84" text-anchor="middle" fill="#64b5f6" font-size="8" font-family="monospace">11</text>
+<line x1="146.39999999999998" y1="173.99" x2="146.39999999999998" y2="76.41" stroke="#81c784" stroke-width="2.2" marker-end="url(#arrV)" opacity="0.95"/>
+<text x="146.39999999999998" y="121.2" text-anchor="middle" fill="#81c784" font-size="8" font-family="monospace">12</text>
+<line x1="244.79999999999998" y1="173.99" x2="244.79999999999998" y2="76.41" stroke="#81c784" stroke-width="2.2" marker-end="url(#arrV)" opacity="0.95"/>
+<text x="244.79999999999998" y="121.2" text-anchor="middle" fill="#81c784" font-size="8" font-family="monospace">13</text>
+<line x1="146.39999999999998" y1="272.39" x2="146.39999999999998" y2="174.81" stroke="#81c784" stroke-width="2.2" marker-end="url(#arrV)" opacity="0.95"/>
+<text x="146.39999999999998" y="219.6" text-anchor="middle" fill="#81c784" font-size="8" font-family="monospace">14</text>
+<line x1="244.79999999999998" y1="272.39" x2="244.79999999999998" y2="174.81" stroke="#81c784" stroke-width="2.2" marker-end="url(#arrV)" opacity="0.95"/>
+<text x="244.79999999999998" y="219.6" text-anchor="middle" fill="#81c784" font-size="8" font-family="monospace">15</text>
+<line x1="148.04" y1="372.43" x2="148.04" y2="273.21" stroke="#81c784" stroke-width="2.2" marker-end="url(#arrV)" opacity="0.95"/>
+<text x="148.04" y="318.82" text-anchor="middle" fill="#81c784" font-size="8" font-family="monospace">16</text>
+<line x1="148.04" y1="571.69" x2="148.04" y2="373.25" stroke="#81c784" stroke-width="2.2" marker-end="url(#arrV)" opacity="0.95"/>
+<text x="148.04" y="468.47" text-anchor="middle" fill="#81c784" font-size="8" font-family="monospace">17</text>
+<line x1="248.07999999999998" y1="372.43" x2="248.07999999999998" y2="273.21" stroke="#81c784" stroke-width="2.2" marker-end="url(#arrV)" opacity="0.95"/>
+<text x="248.07999999999998" y="318.82" text-anchor="middle" fill="#81c784" font-size="8" font-family="monospace">18</text>
+<line x1="248.07999999999998" y1="571.69" x2="248.07999999999998" y2="373.25" stroke="#81c784" stroke-width="2.2" marker-end="url(#arrV)" opacity="0.95"/>
+<text x="248.07999999999998" y="468.47" text-anchor="middle" fill="#81c784" font-size="8" font-family="monospace">19</text>
+<text x="48" y="616.0999999999999" fill="#9e9e9e" font-size="11" font-family="Segoe UI,Arial,sans-serif">Голубой ═ горизонталь (→) · Зелёный │ вертикаль (↑ на экране = к верху листа) · Номер = порядок реза в G-коде</text>
+</svg>

@@ -1,0 +1,7 @@
+id=694
+series=NIMBUS
+name=HELIOS петля без амортизатора, без пружины, вкладная (90/105)
+color=черный никель
+price=140
+mdm=HP90INS-NDS-BL
+link=https://www.mdm-complect.ru/catalog/petli/182772/
