@@ -1,0 +1,49 @@
+{
+  "version": "1.1.25",
+  "files": [
+    {
+      "rel_path": "MAIN_PROJECT/cfg_loader.py",
+      "sha256": "b371ec3735c26c1cbc0ba6c02c308cb33fd2aa41b3b3a9f623b6f3dcc7aab7f6",
+      "size": 6647,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.25/files/MAIN_PROJECT/cfg_loader.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/run.py",
+      "sha256": "49bf4d7787d0222e1a9173c5616a2e24b9a3cbce0d3133ed3b57cf0da437f6b4",
+      "size": 9913,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.25/files/MAIN_PROJECT/run.py"
+    },
+    {
+      "rel_path": "MAIN_PROJECT/ui/clients_dialog.py",
+      "sha256": "77fb042d8cb9476045bb6ba6d471c96aed2bee2bcb546bf6ecd5471be8238c37",
+      "size": 43678,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.25/files/MAIN_PROJECT/ui/clients_dialog.py"
+    },
+    {
+      "rel_path": "db/facade_portal.py",
+      "sha256": "adc945af3d631b8509bcb67bd0cf959e1e08e48694d5961ac2f33a7cd46462e4",
+      "size": 25365,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.25/files/db/facade_portal.py"
+    },
+    {
+      "rel_path": "db/migrations.py",
+      "sha256": "78c1a03a40e2f08c14ddb8e4ecfa4de6317d0b675ab03ed27c413741febda24c",
+      "size": 52958,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.25/files/db/migrations.py"
+    },
+    {
+      "rel_path": "db/models.py",
+      "sha256": "26839898af603831093702f6d7e0b12aaa870b233403bf45f380a903a8054601",
+      "size": 431188,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.25/files/db/models.py"
+    },
+    {
+      "rel_path": "ui/new_client_dialog.py",
+      "sha256": "de410d27d905648ce0978acc968d62b8f30431e88c8cb297a2de13f921bae6b9",
+      "size": 42094,
+      "url": "https://raw.githubusercontent.com/TeplyakovServey/mirrorcut-updates/main/releases/1.1.25/files/ui/new_client_dialog.py"
+    }
+  ],
+  "delete": [],
+  "min_client": "1.1.23"
+}
